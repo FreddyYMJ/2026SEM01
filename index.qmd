@@ -1,0 +1,79 @@
+---
+title: "Bienvenidos a mi sitio"
+format: html
+---
+
+# Introducción
+
+Bienvenido a este proyecto de visualización de datos con Quarto y Altair
+
+# Objetivo
+
+El objetivo de este sitio es mostrar cómo crear gráficos interactivos usando Quarto y Python.
+
+## Objetivo general
+
+Aprender a integrar visualizaciones dinámicas en documentos Quarto.
+
+### Objetivos específicos
+
+1. Cargar y explorar datasets desde `vega_datasets`.
+2. Generar gráficos de dispersión (scatter plots) con Altair.
+3. Publicar el sitio en GitHub Pages.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
